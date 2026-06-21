@@ -98,7 +98,7 @@ All such resources are included in a private GitHub repository. We will provide 
 ### Access
 
 To obtain access to our resources, you can either:
-* send an **email** to [Giovanni Apruzzese](mailto:giovanni.apruzzese@uni.li) (be sure to put the term "LNU-Phish" in the subject of the email!);
+* send an **email** to [Giovanni Apruzzese](mailto:giovannia@ru.is) (be sure to put the term "LNU-Phish" in the subject of the email!);
 * contact [Giovanni Apruzzese](https://giovanniapruzzese.com) in **any other means** (useful if, e.g., your mail is blocked);
 * fill out the **form** available at the following link: [Google Form](https://forms.gle/3XgGJtThDAohjbmQ8)
 
@@ -112,3 +112,11 @@ In any case, please **include your affiliation** when requesting access to our r
 * [Harbin Institute of Technology](http://en.hit.edu.cn/){:target="_blank"}, China
 * [Southeast University](https://cyber.seu.edu.cn/wa_en/2018/1129/c21597a248060/page.psp){:target="_blank"}, China
 * [University of Texas San Antonio](https://www.utsa.edu/){:target="_blank"}, TX, USA
+* [Munich University of Applied Sciences](https://hm.edu/en/index.en.html), Munich, Germany
+* [Nashua High School South](https://south.nashua.edu/), New Hampshire, USA
+* [Anhui University](https://en.ahut.edu.cn/), Hefei, Anhui, China
+* [Hasso-Plattner-Institute](https://hpi.de/en/), Potsdam, Germany
+* [National Tsing Hua University](https://nthu-en.site.nthu.edu.tw/), Hsinchu, Taiwan
+* [Xavier Institute of Management](https://ximb.edu.in/), Bhubaneswar, Odisha, India
+* [East China Normal University](https://english.ecnu.edu.cn/), Shanghai, China
+* [University of Bucharest](https://unibuc.ro/?lang=en), Faculty of Mathematics and Computer Science

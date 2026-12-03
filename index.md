@@ -120,3 +120,4 @@ In any case, please **include your affiliation** when requesting access to our r
 * [Xavier Institute of Management](https://ximb.edu.in/), Bhubaneswar, Odisha, India
 * [East China Normal University](https://english.ecnu.edu.cn/), Shanghai, China
 * [University of Bucharest](https://unibuc.ro/?lang=en), Faculty of Mathematics and Computer Science
+* [University of Information Technology](https://en.uit.edu.vn/), Ho Chi Minh, Vietnam

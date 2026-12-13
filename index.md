@@ -121,3 +121,5 @@ In any case, please **include your affiliation** when requesting access to our r
 * [East China Normal University](https://english.ecnu.edu.cn/), Shanghai, China
 * [University of Bucharest](https://unibuc.ro/?lang=en), Faculty of Mathematics and Computer Science
 * [University of Information Technology](https://en.uit.edu.vn/), Ho Chi Minh, Vietnam
+* [Zhejiang University](https://www.zju.edu.cn/english/), Hangzhou, China
+* [Islington College](https://islington.edu.np/), Nepal
